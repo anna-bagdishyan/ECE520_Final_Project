@@ -27,7 +27,7 @@ The arm was designed to (fit the servos used) in solidworks. you got that buddy
 Table 1 - Register map of the custom AXI4-Lite peripheral
 
 ## System Architecture
-<img width="1067" height="541" alt="blockdiagram3" src="https://github.com/user-attachments/assets/c1cad08f-37a6-441b-bbbf-e556c8894a8b" />
+<img width="441" height="441" alt="blockdiagram3" src="https://github.com/anna-bagdishyan/ECE520_Final_Project/blob/main/Screenshots/block_diagram.png" />
 
 ## Interfaces and Peripherals
 | Function | Pin    |
