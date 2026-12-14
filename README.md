@@ -27,7 +27,7 @@ The arm was designed to (fit the servos used) in solidworks. you got that buddy
 Table 1 - Register map of the custom AXI4-Lite peripheral
 
 ## System Architecture
-buddy put the block diagram
+<img width="1067" height="541" alt="blockdiagram3" src="https://github.com/user-attachments/assets/c1cad08f-37a6-441b-bbbf-e556c8894a8b" />
 
 ## Interfaces and Peripherals
 | Function | Pin    |
@@ -49,5 +49,5 @@ To verify the design, the serial terminal in Vitis was used to monitor the joyst
 When assembling the robot arm, a problem was encountered with the weight. The arm successfully moved before attaching the claw. However, once the claw was attached to the rest of the arm, the shoulder servo could no longer handle the uneven weight, causing the shoulder to fall out of place. The claw grabbed the object successfully, but was not able to be attached to the rest of the arm without the base of the arm being held in place to stabilize it. Without the claw attached, the servos worked individually and together as intended.
 
 ## Video Demonstration
-buddy u have the video in ur google drive
+[Demonstration Video Result](https://drive.google.com/file/d/1EZLYt5P9TigBdIJW1LOoTpaO5_FEQ_a3/view?usp=sharing)
 
