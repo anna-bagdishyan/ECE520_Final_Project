@@ -10,7 +10,9 @@ The joystick communicates with the FPGA programmable logic through SPI, which is
 
 The custom AXI4-Lite peripheral uses memory-mapped registers to exchange data between the PS and PL. The PS reads the joystick positions, SPI status, and switch states from the registers and writes the calculated PWM pulse widths to separate registers for each servo. The register map is shown in Table 1.
 
-The arm was designed to (fit the servos used) in solidworks. you got that buddy
+Using CAD and manufacturer STEP models of Hitec HS-485HB servos, spoke horns (6 legs), and the Zybo Z7 board, all parts of the CAD were designed to ensure each 3D printed part will actually fit and assemble correctly. Once everything was assembled in CAD, it was opened in SolidWorks to verify that parts had full range of motion. The structure was 3D printed using PLA. The robot arm has a claw, base, wrist, and shoulder, and includes an upper and forearm of 90mm and 80mm. 
+
+Each servo is placed into a 3D printed cradle where it is held by M3 screws with nuts and ears. Servos drive parts with a horn shaped pocket where M2.5 screws in the horn leg along with the horn shape turn the part. A shoulder link and wrist link both use two flat plates. One plate of the link is fastened to a servo horn, and the other side is supported on a pivot with an M3 bolt. The servo cradle for the next servo in the chain also supports the two link plates, so that each link acts as a rigid box rather than only supported on a servo shaft. A servo is at the base to turn a 100mm table that supports the shoulder, and a riser lifts the shoulder for the claw to grip down to the table. A claw servo is attached to the claw cradle and drives the claw, and one jaw of the claw is permanently fastened. It was sized for gripping 25mm test cubes. The arm and Zybo board are placed side by side on standoffs from the base plate.
 
 | Register | Offset    | Description |  Access
 | -------------   | ----------- | ----------- | -----------
